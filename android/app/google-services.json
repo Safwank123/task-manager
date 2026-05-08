@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500831259732",
+    "project_id": "task-manger-flutter",
+    "storage_bucket": "task-manger-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500831259732:android:0a9cd13c9b94bf6656f1c1",
+        "android_client_info": {
+          "package_name": "com.example.task_manger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_4dyFFO_wevIvFMco0hhUNCG0s2GopF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
